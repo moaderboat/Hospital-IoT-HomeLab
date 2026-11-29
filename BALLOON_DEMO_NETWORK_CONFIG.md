@@ -1,5 +1,7 @@
 # Balloon Security Demo - UDM-SE Network Configuration
 
+> **Superseded for network details (2026-11-29):** current VLANs, firewall rules and switch ports are in [`NETWORK_INFRASTRUCTURE.md`](NETWORK_INFRASTRUCTURE.md). This file is kept for the demo's design history.
+
 **Purpose:** Network segmentation for security demonstration comparing secure vs vulnerable industrial control systems
 
 **Date Created:** 2026-02-01

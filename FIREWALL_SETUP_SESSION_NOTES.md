@@ -1,5 +1,7 @@
 # Firewall Setup Session Notes - 2026-02-05
 
+> **Historical session notes (2026-02-05).** The current firewall rules and network layout are in [`NETWORK_INFRASTRUCTURE.md`](NETWORK_INFRASTRUCTURE.md).
+
 ## Current Status
 
 ### What We've Accomplished
