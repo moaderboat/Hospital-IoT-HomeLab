@@ -1,5 +1,7 @@
 # Suricata IDS - Port Mirroring Configuration
 
+> **Superseded (2026-11-29):** the IDS is now the bare-metal Suricata laptop (switch port 6 = management, port 7 = mirror of port 15). Current ports and addresses are in [`NETWORK_INFRASTRUCTURE.md`](NETWORK_INFRASTRUCTURE.md).
+
 **Last Updated:** 2026-02-09
 **Status:** In Progress - Configuring SPAN port on UDM-SE
 

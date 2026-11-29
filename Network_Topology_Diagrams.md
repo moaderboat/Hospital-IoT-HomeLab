@@ -1,5 +1,7 @@
 # Hospital Homelab Network - Topology Diagrams
 
+> **Superseded for the physical network (2026-11-29):** section 1 below shows the old February 2026 layout (switch at 10.30.0.10, U6 Pro AP, Dream Router 7). The current network is in [`NETWORK_INFRASTRUCTURE.md`](NETWORK_INFRASTRUCTURE.md). Sections 2–5 (data flow, SSO, VMs, monitoring) are still useful as design diagrams.
+
 **Created:** January 29, 2026
 **Project:** Senior Capstone - Hospital Homelab Network Infrastructure
 
